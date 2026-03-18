@@ -1,0 +1,17 @@
+Give me today's news, death, astro, and gematria digest.
+
+Requirements:
+- Use current web research from reputable sources.
+- Include a sourced sweep of notable deaths reported in the last 24 hours.
+- Use local MCP tools for astro and gematria.
+- Use exact DB matches only.
+- Include:
+  - Astro Snapshot
+  - Top News
+  - Reported Deaths
+  - Gematria Table
+  - Exact DB Matches
+  - Sources
+- Save the final markdown to the exact filename provided by the runner.
+
+If some sources are conflicting or incomplete, say so explicitly.

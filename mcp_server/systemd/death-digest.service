@@ -1,0 +1,7 @@
+[Unit]
+Description=Generate the daily Codex death digest
+
+[Service]
+Type=oneshot
+ExecStart=/home/will/mcp_server/scripts/run_death_digest.sh
+WorkingDirectory=/home/will

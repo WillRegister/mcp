@@ -1,0 +1,23 @@
+Give me today's death digest.
+
+Requirements:
+- Use current web research from reputable sources.
+- Focus on notable deaths reported in the last 24 hours.
+- Make clear this is a sourced sweep, not an exhaustive world census.
+- Use local MCP tools for astro and gematria.
+- Include exact DB matches and cross-cipher notes separately.
+- Include:
+  - Astro Snapshot
+  - Reported Deaths
+  - Gematria Table
+  - Exact DB Matches
+  - Cross-Cipher Notes
+  - Sources
+- Save the final markdown to the exact filename provided by the runner.
+
+For cross-cipher notes:
+- keep exact same-cipher DB matches separate from cross-cipher observations
+- label cross-cipher observations explicitly as cross-cipher and not exact matches
+- only include observations that are concrete and readable
+
+If some sources are conflicting or incomplete, say so explicitly.

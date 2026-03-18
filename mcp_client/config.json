@@ -1,0 +1,14 @@
+{
+  "default_server": "experimental",
+  "servers": {
+    "experimental": {
+      "transport": "stdio",
+      "command": "/home/will/.venv/bin/python",
+      "args": ["/home/will/mcp_server/server.py"]
+    },
+    "experimental_http": {
+      "transport": "streamable-http",
+      "url": "http://127.0.0.1:8768/mcp"
+    }
+  }
+}

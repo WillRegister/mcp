@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the daily Codex death digest each evening
+
+[Timer]
+OnCalendar=*-*-* 18:00:00 UTC
+Persistent=true
+Unit=death-digest.service
+
+[Install]
+WantedBy=timers.target
